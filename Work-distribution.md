@@ -17,6 +17,7 @@
 * Easter egg
 * Loading
 * Ingame UI
+* Credits screen
 
 # Filippo Cavalli
 * Menus and pause system
