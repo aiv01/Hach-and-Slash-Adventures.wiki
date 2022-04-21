@@ -1,0 +1,28 @@
+# Stefano Canavesi
+* Rewired
+* Movement and mouse tracking
+* World logic
+* Main player logic
+* Character stats
+* Class System
+* Skill System
+* Save and flag System
+* Weapon equipment and drops
+* Rich presence
+* Enemy spawn
+* Enemy fade shader
+* Particles
+* Projectiles
+* Balancing
+* Easter egg
+* Loading
+* Ingame UI
+
+# Filippo Cavalli
+* Menus and pause system
+* Map
+* Enemy AI
+* Boss AI
+* Cutscenes
+* Arena triggers
+* Audio
