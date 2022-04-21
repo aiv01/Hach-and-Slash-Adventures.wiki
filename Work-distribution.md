@@ -18,10 +18,11 @@
 * Loading
 * Ingame UI
 * Credits screen
+* Map decorations (Floating rocks) and wandering enemies
 
 # Filippo Cavalli
 * Menus and pause system
-* Map
+* Map layout
 * Enemy AI
 * Boss AI
 * Cutscenes
