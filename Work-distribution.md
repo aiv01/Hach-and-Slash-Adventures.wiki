@@ -10,6 +10,7 @@
 * Weapon equipment and drops
 * Rich presence
 * Enemy spawn
+* Enemy logic
 * Enemy fade shader
 * Particles
 * Projectiles
