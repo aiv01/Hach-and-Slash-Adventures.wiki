@@ -20,6 +20,7 @@
 * Ingame UI
 * Credits screen
 * Map decorations (Floating rocks) and wandering enemies
+* Animation controllers and attack systems
 
 # Filippo Cavalli
 * Menus and pause system
